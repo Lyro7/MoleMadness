@@ -3,6 +3,9 @@
 Mole Madness is a simple Whack-a-Mole style game built with Java and JavaFX.  
 You hit moles by clicking on them before they disappear. The game offers three difficulty levels and a small UI with score and lives.
 
+## Screenshot
+![MoleMadness Scene](screenshot.png)
+
 ## Features
 
 - Three difficulty levels: **Easy**, **Middle**, **Hard**
